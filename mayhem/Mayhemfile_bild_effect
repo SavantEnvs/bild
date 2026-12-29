@@ -1,0 +1,9 @@
+project: savantenvs/bild
+target: bild_effect
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/bild_effect/testsuite
+cmds:
+  - cmd: /mayhem/bild_effect
+    libfuzzer: true
+    timeout: 10
